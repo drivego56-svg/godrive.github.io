@@ -1,0 +1,229 @@
+<!--
+Go Drive — AI-generated Free Website (single-file)
+Files: index.html (this file)
+
+How to use:
+1. Save this file as `index.html` in a folder.
+2. Option A (quick): Drag-and-drop the file into Netlify (Sites → Add new site → Deploy manually) or Vercel for instant hosting (free).
+3. Option B (free forever): Create a GitHub repository named `yourusername.github.io` and upload this index.html. Visit https://yourusername.github.io
+
+Want a ZIP, separate CSS file, or multi-page version? Tell me and I'll generate it.
+-->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Go Drive — Limo & Car Rental</title>
+  <meta name="description" content="Go Drive Limo & Car Rental — Luxury rides, reliable service across the GTA. Book airport transfers, corporate travel, weddings & rentals.">
+
+  <!-- Embedded styles: single-file for easy publishing -->
+  <style>
+    :root{--accent:#00bfa6;--bg:#071026;--card:#081226;--muted:#9fb3c8;--text:#eef6fa}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial;color:var(--text);background:linear-gradient(180deg,#071022 0%,#06101a 100%);-webkit-font-smoothing:antialiased}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{position:sticky;top:0;background:rgba(6,10,16,0.6);backdrop-filter:blur(4px);border-bottom:1px solid rgba(255,255,255,0.02)}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{font-weight:700;color:var(--accent);font-size:18px}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+    nav a:hover{color:var(--text)}
+
+    .hero{display:flex;gap:24px;align-items:center;padding:60px 0}
+    .hero-left{flex:1}
+    .hero h1{font-size:36px;margin:0 0 12px}
+    .hero p{margin:0 0 18px;color:var(--muted);max-width:680px}
+    .cta{display:inline-block;background:var(--accent);color:#031617;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700}
+
+    .hero-right{flex:1;text-align:right}
+    .hero-right img{max-width:420px;border-radius:12px;box-shadow:0 8px 30px rgba(2,8,12,0.6)}
+
+    .section{padding:48px 0}
+    .section h2{color:var(--accent);margin-bottom:12px}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:18px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:20px;border-radius:12px;border:1px solid rgba(255,255,255,0.02)}
+    .card h3{margin:0 0 8px}
+    .muted{color:var(--muted)}
+
+    .fleet{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+    .fleet img{width:100%;height:150px;object-fit:cover;border-radius:8px}
+
+    .contact-grid{display:grid;grid-template-columns:1fr 360px;gap:24px}
+    .contact-card{background:var(--card);padding:18px;border-radius:10px}
+    .contact-card p{margin:8px 0}
+
+    footer{padding:18px 0;text-align:center;color:var(--muted);font-size:14px}
+
+    form label{display:block;margin:10px 0 6px;font-weight:600}
+    input,textarea,select{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:var(--text)}
+    textarea{min-height:120px}
+    .small{font-size:13px;color:var(--muted)}
+
+    @media(max-width:880px){.hero{flex-direction:column;text-align:center}.hero-right{text-align:center}.contact-grid{grid-template-columns:1fr}}
+  </style>
+
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Go Drive — Limo & Car Rental</div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#fleet">Fleet</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="hero">
+      <div class="hero-left">
+        <h1>Luxury rides. Reliable service across the GTA.</h1>
+        <p class="muted">Go Drive provides professional airport transfers, corporate travel, event limousines, and flexible car rentals with a modern fleet and courteous drivers. Book quickly, ride comfortably.</p>
+        <a class="cta" href="#contact">Book a Ride</a>
+        <p class="small" style="margin-top:10px">Phone: <strong><a class="small" href="tel:+16471234567">647‑123‑4567</a></strong> • Email: <a class="small" href="mailto:info@godrivelimo.com">info@godrivelimo.com</a></p>
+      </div>
+      <div class="hero-right">
+        <img src="https://images.unsplash.com/photo-1549921296-3f2f0a2a7c2b?auto=format&fit=crop&w=1200&q=60" alt="Luxury car interior">
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <h2>Our Services</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Airport Transfers</h3>
+          <p class="muted">Timed pickup and drop-off with flight tracking and professional drivers — stress-free travel to and from Pearson, Billy Bishop and more.</p>
+        </div>
+        <div class="card">
+          <h3>Corporate Travel</h3>
+          <p class="muted">Reliable vehicles and discreet, punctual service for meetings, conferences, and client transportation.</p>
+        </div>
+        <div class="card">
+          <h3>Weddings & Events</h3>
+          <p class="muted">Arrive in style with our stretch limos and luxury SUVs — tailored packages available for ceremonies and receptions.</p>
+        </div>
+        <div class="card">
+          <h3>Short & Long-term Rentals</h3>
+          <p class="muted">Economy to executive cars available daily or weekly — perfect for business trips or weekend getaways.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="fleet" class="section">
+      <h2>Our Fleet</h2>
+      <p class="muted">A carefully maintained fleet with options for any occasion — executive sedans, SUVs, and stretch limos.</p>
+      <div class="fleet" style="margin-top:12px">
+        <img src="https://images.unsplash.com/photo-1542367597-7b5f5e8af1f6?auto=format&fit=crop&w=800&q=60" alt="Executive sedan">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=60" alt="Luxury SUV">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=60" alt="Stretch limo">
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact & Booking</h2>
+      <div class="contact-grid">
+        <div>
+          <div class="contact-card">
+            <h3>Quick Info</h3>
+            <p class="muted">📍 Mississauga, Ontario</p>
+            <p class="muted">📞 <a href="tel:+16471234567">647‑123‑4567</a></p>
+            <p class="muted">✉️ <a href="mailto:info@godrivelimo.com">info@godrivelimo.com</a></p>
+            <p class="muted">Hours: 24/7 availability by request</p>
+          </div>
+
+          <div style="margin-top:18px" class="card">
+            <h3>Why choose Go Drive?</h3>
+            <ul class="muted">
+              <li>Experienced, professional drivers</li>
+              <li>Modern, spotless vehicles</li>
+              <li>Easy online booking and responsive support</li>
+            </ul>
+          </div>
+        </div>
+
+        <div>
+          <div class="contact-card">
+            <h3>Book Now — Quick Form</h3>
+            <p class="small">Fill this and we will email you a confirmation. (This uses a mailto link so it opens your email client.)</p>
+            <form id="bookingForm" onsubmit="return sendBooking(event)">
+              <label for="name">Full name</label>
+              <input id="name" name="name" required>
+
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required>
+
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" required>
+
+              <label for="service">Service</label>
+              <select id="service" name="service">
+                <option>Airport Transfer</option>
+                <option>Corporate Travel</option>
+                <option>Wedding / Event</option>
+                <option>Car Rental</option>
+                <option>Other</option>
+              </select>
+
+              <label for="pickup">Pickup address / details</label>
+              <input id="pickup" name="pickup" required>
+
+              <label for="dropoff">Drop-off address (if known)</label>
+              <input id="dropoff" name="dropoff">
+
+              <label for="date">Date & Time</label>
+              <input id="date" name="date" type="datetime-local" required>
+
+              <label for="notes">Additional notes</label>
+              <textarea id="notes" name="notes"></textarea>
+
+              <div style="margin-top:12px;display:flex;gap:10px;align-items:center">
+                <button class="cta" type="submit">Send Booking</button>
+                <div class="small muted">Or call <a href="tel:+16471234567">647‑123‑4567</a></div>
+              </div>
+            </form>
+
+            <div id="message" class="small" style="margin-top:10px;color:var(--muted)"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> Go Drive — Limo & Car Rental. All rights reserved.</p>
+    </footer>
+
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function sendBooking(e){
+      e.preventDefault();
+      const form = document.getElementById('bookingForm');
+      const data = new FormData(form);
+      const entries = Object.fromEntries(data.entries());
+      const subject = encodeURIComponent('New booking request — ' + entries.name + ' (' + entries.service + ')');
+      const bodyLines = [
+        'Name: ' + entries.name,
+        'Email: ' + entries.email,
+        'Phone: ' + entries.phone,
+        'Service: ' + entries.service,
+        'Pickup: ' + entries.pickup,
+        'Dropoff: ' + entries.dropoff,
+        'Date & Time: ' + entries.date,
+        'Notes: ' + entries.notes
+      ];
+      const body = encodeURIComponent(bodyLines.join('\n'));
+      const mailto = 'mailto:info@godrivelimo.com?subject=' + subject + '&body=' + body;
+      // Open user's email client
+      window.location.href = mailto;
+      document.getElementById('message').textContent = 'Opening your email client to send the booking — if nothing happens, please call 647-123-4567.';
+      return false;
+    }
+  </script>
+
+</body>
+</html>
